@@ -34,6 +34,6 @@ while name.lower() !="stop":
 
 for item in students:
     print(item, students[item])
-    print("This is proof i've edited this)
+    print("This is proof i've edited this")
 
 
